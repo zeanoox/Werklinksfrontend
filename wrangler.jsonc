@@ -1,0 +1,10 @@
+{
+  "name": "werklinks-web",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "routes": [
+    { "pattern": "werklinks.nl", "custom_domain": true },
+    { "pattern": "www.werklinks.nl", "custom_domain": true }
+  ],
+  "services": [{ "binding": "API", "service": "werklinks-api" }]
+}
