@@ -29,7 +29,7 @@ const L = {
     paths: { home: '/', services: '/diensten/', quote: '/offerte/', about: '/over-ons/', contact: '/contact/', privacy: '/privacy/', thanks: '/bedankt/' },
     nav: { home: 'Home', services: 'Diensten', about: 'Over ons', contact: 'Contact', quote: 'Offerte aanvragen' },
     tagline: 'Schoonmaak en vastgoedonderhoud in regio Utrecht, geregeld via één aanspreekpunt.',
-    footer: { services: 'Diensten', company: 'Werklinks', contact: 'Contact', area: 'Werkgebied: Utrecht, Nieuwegein, Houten, Zeist, De Bilt, IJsselstein en omgeving.', rights: 'Alle rechten voorbehouden.' },
+    footer: { services: 'Diensten', company: 'Werklinks', contact: 'Contact', area: 'Werkgebied: Utrecht, Nieuwegein, Houten, Zeist, De Bilt, IJsselstein en omgeving.', rights: 'Alle rechten voorbehouden.', legal: 'Werklinks is een handelsnaam van Skill Wave · KvK 97054763' },
     services: [
       { icon: 'clean', title: 'Kantoor- en bedrijfsschoonmaak', text: 'Periodieke schoonmaak van kantoren, praktijkruimtes en bedrijfspanden. Wekelijks, tweewekelijks of op uw eigen schema.', bullets: ['Werkplekken, sanitair en keukens', 'Vloeronderhoud', 'Vaste schoonmaker waar mogelijk'] },
       { icon: 'swap', title: 'Trappenhuis- en VvE-schoonmaak', text: 'Schone entrees, trappenhuizen en gemeenschappelijke ruimtes voor VvE’s en vastgoedbeheerders.', bullets: ['Vast schoonmaakrooster', 'Glas in entree en liftdeuren', 'Rapportage per bezoek'] },
@@ -89,7 +89,7 @@ const L = {
     privacyPage: {
       title: 'Privacyverklaring | Werklinks', desc: 'Hoe Werklinks omgaat met uw persoonsgegevens.', h1: 'Privacyverklaring', updated: 'Laatst bijgewerkt: 29 november 2026',
       body: [
-        ['Wie zijn wij', 'Werklinks (werklinks.nl) bemiddelt in schoonmaak- en onderhoudsdiensten. Voor vragen over privacy kunt u mailen naar <a href="mailto:info@werklinks.nl">info@werklinks.nl</a>.'],
+        ['Wie zijn wij', 'Werklinks (werklinks.nl) is een handelsnaam van Skill Wave, ingeschreven bij de KvK onder nummer 97054763. Werklinks bemiddelt in schoonmaak- en onderhoudsdiensten. Voor vragen over privacy kunt u mailen naar <a href="mailto:info@werklinks.nl">info@werklinks.nl</a>.'],
         ['Welke gegevens wij verwerken', 'Als u een offerte aanvraagt of contact opneemt, verwerken wij de gegevens die u invult: naam, bedrijfsnaam, e-mailadres, telefoonnummer, adres of postcode en de omschrijving van uw klus.'],
         ['Waarvoor wij uw gegevens gebruiken', '<ul><li>Om een offerte op te stellen en contact met u op te nemen;</li><li>Om de opdracht in te plannen en uit te voeren;</li><li>Om de benodigde gegevens te delen met het vakbedrijf dat uw opdracht uitvoert;</li><li>Om te voldoen aan wettelijke verplichtingen, zoals de fiscale bewaarplicht.</li></ul>'],
         ['Grondslag', 'Wij verwerken uw gegevens op basis van uw toestemming en omdat dit nodig is om een offerte of overeenkomst met u uit te voeren.'],
@@ -106,7 +106,7 @@ const L = {
     paths: { home: '/en/', services: '/en/services/', quote: '/en/quote/', about: '/en/about/', contact: '/en/contact/', privacy: '/en/privacy/', thanks: '/en/thank-you/' },
     nav: { home: 'Home', services: 'Services', about: 'About', contact: 'Contact', quote: 'Request a quote' },
     tagline: 'Cleaning and property maintenance in the Utrecht region, arranged through one point of contact.',
-    footer: { services: 'Services', company: 'Werklinks', contact: 'Contact', area: 'Service area: Utrecht, Nieuwegein, Houten, Zeist, De Bilt, IJsselstein and surroundings.', rights: 'All rights reserved.' },
+    footer: { services: 'Services', company: 'Werklinks', contact: 'Contact', area: 'Service area: Utrecht, Nieuwegein, Houten, Zeist, De Bilt, IJsselstein and surroundings.', rights: 'All rights reserved.', legal: 'Werklinks is a trade name of Skill Wave · Chamber of Commerce (KvK) 97054763' },
     services: [
       { icon: 'clean', title: 'Office and commercial cleaning', text: 'Regular cleaning of offices, practices and business premises. Weekly, every two weeks or on your own schedule.', bullets: ['Workspaces, restrooms and kitchens', 'Floor care', 'A regular cleaner where possible'] },
       { icon: 'swap', title: 'Stairwell and HOA cleaning', text: 'Clean entrances, stairwells and shared spaces for owners’ associations (VvE) and property managers.', bullets: ['Fixed cleaning schedule', 'Entrance glass and lift doors', 'Report after every visit'] },
@@ -166,7 +166,7 @@ const L = {
     privacyPage: {
       title: 'Privacy statement | Werklinks', desc: 'How Werklinks handles your personal data.', h1: 'Privacy statement', updated: 'Last updated: 29 November 2026',
       body: [
-        ['Who we are', 'Werklinks (werklinks.nl) arranges cleaning and maintenance services. For privacy questions, email <a href="mailto:info@werklinks.nl">info@werklinks.nl</a>.'],
+        ['Who we are', 'Werklinks (werklinks.nl) is a trade name of Skill Wave, registered with the Dutch Chamber of Commerce (KvK) under number 97054763. Werklinks arranges cleaning and maintenance services. For privacy questions, email <a href="mailto:info@werklinks.nl">info@werklinks.nl</a>.'],
         ['Data we process', 'When you request a quote or contact us, we process the data you enter: name, company name, email address, phone number, address or postcode, and the description of your job.'],
         ['Why we use your data', '<ul><li>To prepare a quote and contact you;</li><li>To schedule and carry out the job;</li><li>To share the necessary details with the company that carries out your job;</li><li>To meet legal obligations, such as tax record-keeping.</li></ul>'],
         ['Legal basis', 'We process your data based on your consent and because it is necessary to prepare a quote or perform an agreement with you.'],
@@ -247,7 +247,7 @@ ${body}
         <li><a href="mailto:offerte@werklinks.nl">offerte@werklinks.nl</a></li>
       </ul></div>
     </div>
-    <div class="foot-bottom"><span>© ${YEAR} Werklinks. ${t.footer.rights}</span><span><a href="${o.paths[key]}" hreflang="${o.code}">${t.otherName === 'English' ? 'English' : 'Nederlands'}</a></span></div>
+    <div class="foot-bottom"><span>© ${YEAR} Werklinks. ${t.footer.rights} ${t.footer.legal}</span><span><a href="${o.paths[key]}" hreflang="${o.code}">${t.otherName === 'English' ? 'English' : 'Nederlands'}</a></span></div>
   </div>
 </footer>
 <script src="/assets/app.js" defer></script>
@@ -267,7 +267,7 @@ const pages = {
     const h = t.home;
     const jsonld = `<script type="application/ld+json">${JSON.stringify({
       '@context': 'https://schema.org', '@type': 'LocalBusiness', name: 'Werklinks', url: SITE + t.paths.home,
-      email: 'info@werklinks.nl', description: h.desc,
+      email: 'info@werklinks.nl', legalName: 'Skill Wave', identifier: { '@type': 'PropertyValue', propertyID: 'KvK', value: '97054763' }, description: h.desc,
       areaServed: ['Utrecht', 'Nieuwegein', 'Houten', 'Zeist', 'De Bilt', 'IJsselstein'].map(n => ({ '@type': 'City', name: n }))
     })}</script>`;
     const body = `
