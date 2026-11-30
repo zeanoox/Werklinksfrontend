@@ -93,7 +93,7 @@ const L = {
       whyH: 'Wat u krijgt',
       why: [
         { icon: 'repeat', title: 'Extra opdrachten', text: 'Wij doen de verkoop, offertes en klantcontact. U ontvangt opdrachten met een duidelijke werkomschrijving.' },
-        { icon: 'clock', title: 'Snel betaald', text: 'Betaling binnen 14 dagen na de klus, ook als de klant later betaalt.' },
+        { icon: 'clock', title: 'Flexibel plannen', text: 'U geeft aan wanneer u beschikbaar bent. Wij plannen de opdrachten daaromheen.' },
         { icon: 'shield', title: 'Vaste afspraken', text: 'Prijs per klus vooraf afgesproken. U kiest zelf welke opdrachten u aanneemt.' },
         { icon: 'one', title: 'Geen kosten', text: 'Aanmelden en partner zijn is gratis. Geen abonnement, geen leadkosten.' }
       ],
@@ -186,7 +186,7 @@ const L = {
       whyH: 'What you get',
       why: [
         { icon: 'repeat', title: 'Extra jobs', text: 'We handle sales, quotes and customer contact. You receive jobs with a clear work description.' },
-        { icon: 'clock', title: 'Paid fast', text: 'Payment within 14 days after the job, even if the customer pays later.' },
+        { icon: 'clock', title: 'Flexible scheduling', text: 'You tell us when you are available. We plan the jobs around that.' },
         { icon: 'shield', title: 'Clear agreements', text: 'Price per job agreed in advance. You choose which jobs you accept.' },
         { icon: 'one', title: 'No costs', text: 'Registering and being a partner is free. No subscription, no lead fees.' }
       ],
