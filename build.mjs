@@ -40,26 +40,26 @@ const L = {
     ],
     home: {
       title: 'Werklinks | Schoonmaak en onderhoud regio Utrecht',
-      desc: 'Werklinks regelt schoonmaak en vastgoedonderhoud in regio Utrecht via betrouwbare, gescreende vakbedrijven. Eén aanspreekpunt en een offerte binnen 24 uur.',
+      desc: 'Werklinks regelt schoonmaak en vastgoedonderhoud in regio Utrecht via betrouwbare, gescreende vakbedrijven. Eén aanspreekpunt en een duidelijke offerte.',
       eyebrow: 'Regio Utrecht',
       h1: 'Schoonmaak en onderhoud, zonder gedoe geregeld',
       lead: 'Werklinks koppelt u aan betrouwbare schoonmaak- en onderhoudsbedrijven uit de regio. Wij verzorgen de offerte, de planning en de controle. U heeft één aanspreekpunt.',
       ctaPrimary: 'Gratis offerte aanvragen', ctaSecondary: 'Bekijk diensten',
-      checks: ['Offerte binnen 24 uur (werkdagen)', 'Gescreende vakbedrijven uit de regio', 'Wij controleren of het werk goed is uitgevoerd'],
+      checks: ['Duidelijke offerte, vooraf afgesproken', 'Gescreende vakbedrijven uit de regio', 'Wij controleren of het werk goed is uitgevoerd'],
       cardTitle: 'Zo werkt het',
-      steps: [['Vraag aan', 'Vertel ons wat u nodig heeft via het formulier.'], ['Ontvang een offerte', 'Binnen 24 uur een duidelijke prijs.'], ['Wij regelen het', 'Wij plannen het werk in en volgen het op.']],
+      steps: [['Vraag aan', 'Vertel ons wat u nodig heeft via het formulier.'], ['Ontvang een offerte', 'Een duidelijke prijs, vooraf afgesproken.'], ['Wij regelen het', 'Wij plannen het werk in en volgen het op.']],
       servicesH: 'Onze diensten', servicesP: 'Van wekelijkse kantoorschoonmaak tot een woning die snel weer verhuurklaar moet zijn.',
       whyH: 'Waarom Werklinks?',
       why: [
         { icon: 'one', title: 'Eén aanspreekpunt', text: 'Geen losse afspraken met verschillende bedrijven. U regelt alles via ons.' },
         { icon: 'shield', title: 'Betrouwbare uitvoerders', text: 'Wij werken alleen met bedrijven die wij zelf hebben gecontroleerd en die afspraken nakomen.' },
-        { icon: 'clock', title: 'Snel geregeld', text: 'Offerte binnen 24 uur op werkdagen en korte lijnen bij vragen of wijzigingen.' },
+        { icon: 'clock', title: 'Snel geregeld', text: 'Korte lijnen bij vragen of wijzigingen, via één aanspreekpunt.' },
         { icon: 'repeat', title: 'Vast contract mogelijk', text: 'Wekelijks, maandelijks of per kwartaal: één vaste afspraak, één factuur.' }
       ],
       forH: 'Voor wie?',
       forP: 'Wij werken voor zakelijke klanten en particulieren in regio Utrecht.',
       who: ['Vastgoedbeheerders', 'Makelaars', 'Verhuurders', 'VvE’s', 'Kantoren en bedrijven', 'Winkels en praktijken', 'Particulieren'],
-      ctaH: 'Benieuwd wat het kost?', ctaP: 'Vraag vrijblijvend een offerte aan. U ontvangt binnen 24 uur een reactie.',
+      ctaH: 'Benieuwd wat het kost?', ctaP: 'Vraag vrijblijvend een offerte aan. Wij nemen zo snel mogelijk contact met u op.',
       faqH: 'Veelgestelde vragen',
       faq: [
         ['Is een offerte gratis?', 'Ja. Een offerte aanvragen is gratis en vrijblijvend.'],
@@ -78,14 +78,14 @@ const L = {
         ['Werkt u zelf in schoonmaak of onderhoud?', 'Wij zijn altijd op zoek naar betrouwbare partners in de regio Utrecht. Wij brengen u opdrachten; u doet waar u goed in bent. <a href="/partner-worden/">Meld u hier aan als partner</a>.']
       ]
     },
-    contactPage: { title: 'Contact | Werklinks', desc: 'Neem contact op met Werklinks voor schoonmaak en onderhoud in regio Utrecht.', h1: 'Contact', lead: 'Heeft u een vraag of wilt u direct een prijs? Wij reageren op werkdagen binnen 24 uur.', general: 'Algemene vragen', quotes: 'Offertes', partners: 'Samenwerken als vakbedrijf', area: 'Werkgebied', areaText: 'Utrecht, Nieuwegein, Houten, Zeist, De Bilt, IJsselstein en omgeving.', quickH: 'Snel een prijs?', quickP: 'Via het offerteformulier geeft u in één keer alle informatie door die wij nodig hebben.' },
+    contactPage: { title: 'Contact | Werklinks', desc: 'Neem contact op met Werklinks voor schoonmaak en onderhoud in regio Utrecht.', h1: 'Contact', lead: 'Heeft u een vraag of wilt u een prijs? Stuur ons een bericht, wij reageren zo snel mogelijk.', general: 'Algemene vragen', quotes: 'Offertes', partners: 'Samenwerken als vakbedrijf', area: 'Werkgebied', areaText: 'Utrecht, Nieuwegein, Houten, Zeist, De Bilt, IJsselstein en omgeving.', quickH: 'Snel een prijs?', quickP: 'Via het offerteformulier geeft u in één keer alle informatie door die wij nodig hebben.' },
     quotePage: {
       title: 'Offerte aanvragen | Werklinks', desc: 'Vraag gratis en vrijblijvend een offerte aan voor schoonmaak of onderhoud in regio Utrecht.',
-      h1: 'Offerte aanvragen', lead: 'Vul het formulier in. U ontvangt binnen 24 uur (werkdagen) een offerte of een reactie met vragen.',
+      h1: 'Offerte aanvragen', lead: 'Vul het formulier in. Wij nemen zo snel mogelijk contact met u op met een offerte of een paar korte vragen.',
       f: { name: 'Naam', company: 'Bedrijf', optional: '(optioneel)', email: 'E-mailadres', phone: 'Telefoonnummer', type: 'Ik ben een', types: ['Bedrijf / kantoor', 'Vastgoedbeheerder', 'Makelaar', 'Verhuurder', 'VvE', 'Particulier', 'Anders'], service: 'Dienst', serviceOther: 'Anders / weet ik nog niet', frequency: 'Hoe vaak?', freqs: ['Eenmalig', 'Wekelijks', 'Om de week', 'Maandelijks', 'Anders'], place: 'Postcode of plaats', date: 'Gewenste startdatum', message: 'Omschrijving', messagePh: 'Bijvoorbeeld: kantoor van 200 m², 2 toiletten, schoonmaak 2x per week in de avond.', consent: 'Ik ga akkoord met de verwerking van mijn gegevens volgens de <a href="/privacy/">privacyverklaring</a>.', submit: 'Offerte aanvragen', select: 'Maak een keuze' },
-      sideH: 'Wat gebeurt er hierna?', side: ['Wij bekijken uw aanvraag dezelfde of de volgende werkdag.', 'Bij twijfel bellen of mailen wij u voor een korte toelichting.', 'U ontvangt een duidelijke offerte. Pas na uw akkoord plannen wij het werk in.'], sideMail: 'Liever mailen? Stuur uw vraag naar'
+      sideH: 'Wat gebeurt er hierna?', side: ['Wij bekijken uw aanvraag zorgvuldig.', 'Bij twijfel mailen wij u met een korte vraag.', 'U ontvangt een duidelijke offerte. Pas na uw akkoord plannen wij het werk in.'], sideMail: 'Liever mailen? Stuur uw vraag naar'
     },
-    thanksPage: { title: 'Bedankt | Werklinks', h1: 'Bedankt voor uw aanvraag', lead: 'Wij hebben uw aanvraag ontvangen en nemen binnen 24 uur (werkdagen) contact met u op.', partnerH1: 'Bedankt voor uw aanmelding', partnerLead: 'Wij nemen binnen 2 werkdagen contact met u op voor een kort kennismakingsgesprek.', contactH1: 'Bedankt voor uw bericht', contactLead: 'Wij reageren binnen 24 uur (werkdagen).', mail: 'U ontvangt ook een bevestiging per e-mail. Niets ontvangen? Kijk even in uw spam-map.', ref: 'Uw referentienummer:', back: 'Terug naar home' },
+    thanksPage: { title: 'Bedankt | Werklinks', h1: 'Bedankt voor uw aanvraag', lead: 'Wij hebben uw aanvraag ontvangen en nemen zo snel mogelijk contact met u op.', partnerH1: 'Bedankt voor uw aanmelding', partnerLead: 'Wij nemen binnen 2 werkdagen per e-mail contact met u op voor een korte kennismaking.', contactH1: 'Bedankt voor uw bericht', contactLead: 'Wij reageren binnen 24 uur (werkdagen).', mail: 'U ontvangt ook een bevestiging per e-mail. Niets ontvangen? Kijk even in uw spam-map.', ref: 'Uw referentienummer:', back: 'Terug naar home' },
     contactForm: { h: 'Stuur ons een bericht', name: 'Naam', email: 'E-mailadres', phone: 'Telefoonnummer', subject: 'Onderwerp', message: 'Bericht', optional: '(optioneel)', consent: 'Ik ga akkoord met de verwerking van mijn gegevens volgens de <a href="/privacy/">privacyverklaring</a>.', submit: 'Verstuur bericht', or: 'Liever direct mailen?' },
     partnerPage: {
       title: 'Partner worden | Werklinks', desc: 'Schoonmaak-, onderhouds- of hoveniersbedrijf in regio Utrecht? Meld u aan als partner van Werklinks en ontvang extra opdrachten.',
@@ -100,7 +100,7 @@ const L = {
       reqH: 'Wat wij vragen', req: ['Inschrijving bij de KvK', 'Een bedrijfsaansprakelijkheidsverzekering (AVB)', 'Vakkundig, op tijd en netjes werken', 'Correcte betaling van uw medewerkers volgens de cao'],
       formH: 'Aanmelden als partner',
       f: { company: 'Bedrijfsnaam', contact_name: 'Contactpersoon', email: 'E-mailadres', phone: 'Telefoonnummer', kvk: 'KvK-nummer (8 cijfers)', services: 'Welke diensten levert u?', servicesPh: 'Bijv. kantoorschoonmaak, glasbewassing, klein onderhoud', area: 'Werkgebied', areaPh: 'Bijv. Utrecht, Nieuwegein, Houten', team_size: 'Aantal medewerkers', website_url: 'Website', message: 'Toelichting', messagePh: 'Ervaring, certificaten (VCA, Keurmerk Schoon), beschikbaarheid, tarieven...', optional: '(optioneel)', consent: 'Ik ga akkoord met de verwerking van mijn gegevens volgens de <a href="/privacy/">privacyverklaring</a>.', submit: 'Aanmelden' },
-      side: 'Na uw aanmelding bellen wij u binnen 2 werkdagen voor een kennismaking. Daarna ontvangt u de samenwerkingsovereenkomst.'
+      side: 'Na uw aanmelding mailen wij u binnen 2 werkdagen voor een kennismaking. Daarna ontvangt u de samenwerkingsovereenkomst.'
     },
     privacyPage: {
       title: 'Privacyverklaring | Werklinks', desc: 'Hoe Werklinks omgaat met uw persoonsgegevens.', h1: 'Privacyverklaring', updated: 'Laatst bijgewerkt: 29 november 2026',
@@ -133,26 +133,26 @@ const L = {
     ],
     home: {
       title: 'Werklinks | Cleaning and maintenance in the Utrecht region',
-      desc: 'Werklinks arranges cleaning and property maintenance in the Utrecht region through reliable, vetted local companies. One point of contact and a quote within 24 hours.',
+      desc: 'Werklinks arranges cleaning and property maintenance in the Utrecht region through reliable, vetted local companies. One point of contact and a clear quote.',
       eyebrow: 'Utrecht region',
       h1: 'Cleaning and maintenance, arranged without hassle',
       lead: 'Werklinks connects you with reliable local cleaning and maintenance companies. We handle the quote, the scheduling and the quality check. You have one point of contact.',
       ctaPrimary: 'Get a free quote', ctaSecondary: 'View services',
-      checks: ['Quote within 24 hours (working days)', 'Vetted local companies', 'We check that the work was done properly'],
+      checks: ['Clear quote, agreed in advance', 'Vetted local companies', 'We check that the work was done properly'],
       cardTitle: 'How it works',
-      steps: [['Tell us', 'Describe what you need in the form.'], ['Get a quote', 'A clear price within 24 hours.'], ['We arrange it', 'We schedule the work and follow up.']],
+      steps: [['Tell us', 'Describe what you need in the form.'], ['Get a quote', 'A clear price, agreed in advance.'], ['We arrange it', 'We schedule the work and follow up.']],
       servicesH: 'Our services', servicesP: 'From weekly office cleaning to getting a property ready for the next tenant.',
       whyH: 'Why Werklinks?',
       why: [
         { icon: 'one', title: 'One point of contact', text: 'No separate arrangements with different companies. You handle everything through us.' },
         { icon: 'shield', title: 'Reliable providers', text: 'We only work with companies we have checked ourselves and that keep their promises.' },
-        { icon: 'clock', title: 'Arranged quickly', text: 'Quotes within 24 hours on working days, and short lines for questions or changes.' },
+        { icon: 'clock', title: 'Arranged quickly', text: 'Short lines for questions or changes, through one point of contact.' },
         { icon: 'repeat', title: 'Fixed contracts available', text: 'Weekly, monthly or quarterly: one fixed arrangement, one invoice.' }
       ],
       forH: 'Who we work for',
       forP: 'We work for business and private customers in the Utrecht region.',
       who: ['Property managers', 'Real estate agents', 'Landlords', 'Owners’ associations', 'Offices and businesses', 'Shops and practices', 'Homeowners'],
-      ctaH: 'Curious about the price?', ctaP: 'Request a free, no-obligation quote. You will hear from us within 24 hours.',
+      ctaH: 'Curious about the price?', ctaP: 'Request a free, no-obligation quote. We will contact you as soon as possible.',
       faqH: 'Frequently asked questions',
       faq: [
         ['Is a quote free?', 'Yes. Requesting a quote is free and without obligation.'],
@@ -171,14 +171,14 @@ const L = {
         ['Do you work in cleaning or maintenance?', 'We are always looking for reliable partners in the Utrecht region. We bring you jobs; you do what you do best. <a href="/en/become-a-partner/">Register as a partner here</a>.']
       ]
     },
-    contactPage: { title: 'Contact | Werklinks', desc: 'Contact Werklinks for cleaning and maintenance in the Utrecht region.', h1: 'Contact', lead: 'Have a question or want a price right away? We reply within 24 hours on working days.', general: 'General questions', quotes: 'Quotes', partners: 'Partner with us as a provider', area: 'Service area', areaText: 'Utrecht, Nieuwegein, Houten, Zeist, De Bilt, IJsselstein and surroundings.', quickH: 'Need a price fast?', quickP: 'The quote form collects everything we need in one go.' },
+    contactPage: { title: 'Contact | Werklinks', desc: 'Contact Werklinks for cleaning and maintenance in the Utrecht region.', h1: 'Contact', lead: 'Have a question or want a price? Send us a message and we will reply as soon as possible.', general: 'General questions', quotes: 'Quotes', partners: 'Partner with us as a provider', area: 'Service area', areaText: 'Utrecht, Nieuwegein, Houten, Zeist, De Bilt, IJsselstein and surroundings.', quickH: 'Need a price fast?', quickP: 'The quote form collects everything we need in one go.' },
     quotePage: {
       title: 'Request a quote | Werklinks', desc: 'Request a free, no-obligation quote for cleaning or maintenance in the Utrecht region.',
-      h1: 'Request a quote', lead: 'Fill in the form. You will receive a quote, or a reply with questions, within 24 hours (working days).',
+      h1: 'Request a quote', lead: 'Fill in the form. We will contact you as soon as possible with a quote or a few short questions.',
       f: { name: 'Name', company: 'Company', optional: '(optional)', email: 'Email address', phone: 'Phone number', type: 'I am a', types: ['Business / office', 'Property manager', 'Real estate agent', 'Landlord', 'Owners’ association (VvE)', 'Private customer', 'Other'], service: 'Service', serviceOther: 'Other / not sure yet', frequency: 'How often?', freqs: ['One-off', 'Weekly', 'Every two weeks', 'Monthly', 'Other'], place: 'Postcode or town', date: 'Preferred start date', message: 'Description', messagePh: 'For example: 200 m² office, 2 toilets, cleaning twice a week in the evening.', consent: 'I agree to the processing of my data in line with the <a href="/en/privacy/">privacy statement</a>.', submit: 'Request a quote', select: 'Choose an option' },
-      sideH: 'What happens next?', side: ['We review your request the same or next working day.', 'If anything is unclear, we call or email you briefly.', 'You receive a clear quote. We only schedule the work after you agree.'], sideMail: 'Prefer email? Send your request to'
+      sideH: 'What happens next?', side: ['We review your request carefully.', 'If anything is unclear, we email you with a short question.', 'You receive a clear quote. We only schedule the work after you agree.'], sideMail: 'Prefer email? Send your request to'
     },
-    thanksPage: { title: 'Thank you | Werklinks', h1: 'Thank you for your request', lead: 'We have received your request and will contact you within 24 hours (working days).', partnerH1: 'Thank you for registering', partnerLead: 'We will contact you within 2 working days for a short introduction call.', contactH1: 'Thank you for your message', contactLead: 'We will get back to you within 24 hours (working days).', mail: 'You will also receive a confirmation by email. Nothing there? Please check your spam folder.', ref: 'Your reference number:', back: 'Back to home' },
+    thanksPage: { title: 'Thank you | Werklinks', h1: 'Thank you for your request', lead: 'We have received your request and will contact you as soon as possible.', partnerH1: 'Thank you for registering', partnerLead: 'We will contact you within 2 working days by email for a short introduction.', contactH1: 'Thank you for your message', contactLead: 'We will get back to you within 24 hours (working days).', mail: 'You will also receive a confirmation by email. Nothing there? Please check your spam folder.', ref: 'Your reference number:', back: 'Back to home' },
     contactForm: { h: 'Send us a message', name: 'Name', email: 'Email address', phone: 'Phone number', subject: 'Subject', message: 'Message', optional: '(optional)', consent: 'I agree to the processing of my data in line with the <a href="/en/privacy/">privacy statement</a>.', submit: 'Send message', or: 'Prefer to email directly?' },
     partnerPage: {
       title: 'Become a partner | Werklinks', desc: 'Cleaning, maintenance or gardening company in the Utrecht region? Register as a Werklinks partner and receive extra jobs.',
@@ -193,7 +193,7 @@ const L = {
       reqH: 'What we ask', req: ['Registration with the Chamber of Commerce (KvK)', 'Business liability insurance', 'Skilled, punctual and tidy work', 'Correct pay for your staff in line with the collective agreement'],
       formH: 'Register as a partner',
       f: { company: 'Company name', contact_name: 'Contact person', email: 'Email address', phone: 'Phone number', kvk: 'KvK number (8 digits)', services: 'Which services do you provide?', servicesPh: 'E.g. office cleaning, window cleaning, minor maintenance', area: 'Service area', areaPh: 'E.g. Utrecht, Nieuwegein, Houten', team_size: 'Number of staff', website_url: 'Website', message: 'Additional information', messagePh: 'Experience, certificates (VCA, Keurmerk Schoon), availability, rates...', optional: '(optional)', consent: 'I agree to the processing of my data in line with the <a href="/en/privacy/">privacy statement</a>.', submit: 'Register' },
-      side: 'After registering, we will call you within 2 working days for an introduction. Then you will receive the partner agreement.'
+      side: 'After registering, we will email you within 2 working days for an introduction. Then you will receive the partner agreement.'
     },
     privacyPage: {
       title: 'Privacy statement | Werklinks', desc: 'How Werklinks handles your personal data.', h1: 'Privacy statement', updated: 'Last updated: 29 November 2026',
