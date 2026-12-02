@@ -433,7 +433,7 @@ ${ctaBand(t)}`;
   </div>
   <div class="row">
     <div><label for="email">${f.email}</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
-    <div><label for="phone">${f.phone}</label><input id="phone" name="phone" type="tel" autocomplete="tel" required maxlength="40"></div>
+    <div><label for="phone">${f.phone} <span class="opt">${f.optional}</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
   </div>
   <div class="row">
     <div><label for="customer_type">${f.type}</label><select id="customer_type" name="customer_type" required>${opts(f.types)}</select></div>
